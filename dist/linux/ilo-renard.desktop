@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=iLO Renard
+GenericName=Gestion de serveurs HP iLO
+Comment=Pilotage des HP iLO 2, iLO 3 et LO100 : santé, alimentation, console distante
+Exec=@INSTALL_DIR@/ilo-renard
+Icon=@INSTALL_DIR@/ilo-renard.png
+Terminal=false
+Categories=System;
+Keywords=iLO;HP;serveur;KVM;

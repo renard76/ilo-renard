@@ -1,0 +1,378 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<EVENT_LOG DESCRIPTION="iLO 2 Event Log">
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO 2."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 17:24"
+  INITIAL_UPDATE="08/09/2025 17:24"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was previously [NOT SET]."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 18:26"
+  INITIAL_UPDATE="08/09/2025 18:26"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was 08/09/2025  17:26:42."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 18:54"
+  INITIAL_UPDATE="08/09/2025 18:34"
+  COUNT="6"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 18:54"
+  INITIAL_UPDATE="08/09/2025 18:34"
+  COUNT="2"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 18:54"
+  INITIAL_UPDATE="08/09/2025 18:34"
+  COUNT="6"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 19:34"
+  INITIAL_UPDATE="08/09/2025 19:10"
+  COUNT="3"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 19:10"
+  INITIAL_UPDATE="08/09/2025 19:10"
+  COUNT="2"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 19:34"
+  INITIAL_UPDATE="08/09/2025 19:34"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO 2."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="28"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO 2."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 20:13"
+  INITIAL_UPDATE="08/09/2025 20:13"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was previously [NOT SET]."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 20:15"
+  INITIAL_UPDATE="08/09/2025 20:15"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/09/2025 20:15"
+  INITIAL_UPDATE="08/09/2025 20:15"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO 2."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:30"
+  INITIAL_UPDATE="08/10/2025 21:30"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was previously [NOT SET]."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:55"
+  INITIAL_UPDATE="08/10/2025 21:38"
+  COUNT="9"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:59"
+  INITIAL_UPDATE="08/10/2025 21:38"
+  COUNT="9"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:42"
+  INITIAL_UPDATE="08/10/2025 21:42"
+  COUNT="1"
+  DESCRIPTION="New user: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:42"
+  INITIAL_UPDATE="08/10/2025 21:42"
+  COUNT="1"
+  DESCRIPTION="iLO 2 RBSU exited."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:47"
+  INITIAL_UPDATE="08/10/2025 21:47"
+  COUNT="1"
+  DESCRIPTION="iLO 2 network link up at 100 Mbps."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 21:55"
+  INITIAL_UPDATE="08/10/2025 21:55"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:41"
+  INITIAL_UPDATE="08/10/2025 22:03"
+  COUNT="9"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:03"
+  INITIAL_UPDATE="08/10/2025 22:03"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:05"
+  INITIAL_UPDATE="08/10/2025 22:05"
+  COUNT="1"
+  DESCRIPTION="Browser login: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:10"
+  INITIAL_UPDATE="08/10/2025 22:10"
+  COUNT="1"
+  DESCRIPTION="License added by: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:11"
+  INITIAL_UPDATE="08/10/2025 22:11"
+  COUNT="2"
+  DESCRIPTION="Virtual media connected by: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:11"
+  INITIAL_UPDATE="08/10/2025 22:11"
+  COUNT="1"
+  DESCRIPTION="Virtual media disconnected by: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:12"
+  INITIAL_UPDATE="08/10/2025 22:12"
+  COUNT="1"
+  DESCRIPTION="Virtual media disconnected by: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:41"
+  INITIAL_UPDATE="08/10/2025 22:12"
+  COUNT="9"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:13"
+  INITIAL_UPDATE="08/10/2025 22:13"
+  COUNT="1"
+  DESCRIPTION="Browser login: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:13"
+  INITIAL_UPDATE="08/10/2025 22:13"
+  COUNT="1"
+  DESCRIPTION="Remote console started by: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/10/2025 22:16"
+  INITIAL_UPDATE="08/10/2025 22:16"
+  COUNT="1"
+  DESCRIPTION="Virtual media connected by: thib."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 00:00"
+  INITIAL_UPDATE="08/11/2025 00:00"
+  COUNT="1"
+  DESCRIPTION="Browser logout: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 00:00"
+  INITIAL_UPDATE="08/11/2025 00:00"
+  COUNT="1"
+  DESCRIPTION="Browser logout: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 00:00"
+  INITIAL_UPDATE="08/11/2025 00:00"
+  COUNT="1"
+  DESCRIPTION="Browser login: thib - 192.168.1.4(DNS name not found)."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 01:59"
+  INITIAL_UPDATE="08/11/2025 01:57"
+  COUNT="6"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 01:59"
+  INITIAL_UPDATE="08/11/2025 01:57"
+  COUNT="6"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 2"
+  LAST_UPDATE="08/11/2025 01:58"
+  INITIAL_UPDATE="08/11/2025 01:58"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ </EVENT_LOG>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

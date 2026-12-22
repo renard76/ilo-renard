@@ -1,0 +1,378 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<EVENT_LOG DESCRIPTION="Integrated Management Log">
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/21/2025 20:16"
+  INITIAL_UPDATE="11/21/2025 20:16"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Invalid Memory Configuration - Unsupported DIMM In Processor 1 Socket 3. This DIMM does not support thermal monitoring. A less efficient cooling solution with fans running at higher speeds will be utilized to all"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/21/2025 20:16"
+  INITIAL_UPDATE="11/21/2025 20:16"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Invalid Memory Configuration - Unsupported DIMM In Processor 1 Socket 6. This DIMM does not support thermal monitoring. A less efficient cooling solution with fans running at higher speeds will be utilized to all"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/21/2025 20:16"
+  INITIAL_UPDATE="11/21/2025 20:16"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Invalid Memory Configuration - Unsupported DIMM In Processor 2 Socket 3. This DIMM does not support thermal monitoring. A less efficient cooling solution with fans running at higher speeds will be utilized to all"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/21/2025 20:16"
+  INITIAL_UPDATE="11/21/2025 20:16"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Invalid Memory Configuration - Unsupported DIMM In Processor 2 Socket 6. This DIMM does not support thermal monitoring. A less efficient cooling solution with fans running at higher speeds will be utilized to all"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 4. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 6. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 5. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 4. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 3. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 2. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 1. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 8. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 18:58"
+  INITIAL_UPDATE="11/28/2025 18:58"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 7. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 1. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 3. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 2. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 1. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 6. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 5. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 4. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 8. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:05"
+  INITIAL_UPDATE="11/28/2025 19:05"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 7. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 8. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 7. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 6. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 5. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 1 DIMM 4. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 8. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:08"
+  INITIAL_UPDATE="11/28/2025 19:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 7. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="Maintenance"
+  LAST_UPDATE="11/28/2025 19:13"
+  INITIAL_UPDATE="11/28/2025 19:13"
+  COUNT="1"
+  DESCRIPTION="Memory Configuration Error: System boot halted."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:17"
+  INITIAL_UPDATE="11/28/2025 19:17"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 9. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="11/28/2025 19:17"
+  INITIAL_UPDATE="11/28/2025 19:17"
+  COUNT="1"
+  DESCRIPTION="POST Error: 207-Memory initialization error on Processor 2 DIMM 8. The operating system may not have access to all of the memory installed in the system."
+ />
+ <EVENT
+  SEVERITY="Critical"
+  CLASS="CPU"
+  LAST_UPDATE="01/27/2026 22:24"
+  INITIAL_UPDATE="01/27/2026 22:24"
+  COUNT="1"
+  DESCRIPTION="Uncorrectable Machine Check Exception (Board 0, Processor 1, APIC ID 0x00000000, Bank 0x00000005, Status 0xFE000000'00800400, Address 0x00000000'00006C56, Misc 0x00000000'00000000)"
+ />
+ <EVENT
+  SEVERITY="Critical"
+  CLASS="CPU"
+  LAST_UPDATE="01/27/2026 22:24"
+  INITIAL_UPDATE="01/27/2026 22:24"
+  COUNT="1"
+  DESCRIPTION="Uncorrectable Machine Check Exception (Board 0, Processor 1, APIC ID 0x00000001, Bank 0x00000005, Status 0xFE000000'00800400, Address 0x00000000'00006C56, Misc 0x00000000'00000000)"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="Power"
+  LAST_UPDATE="01/27/2026 22:54"
+  INITIAL_UPDATE="01/27/2026 22:43"
+  COUNT="2"
+  DESCRIPTION="System Power Supply: General Failure (Power Supply 1)"
+ />
+ </EVENT_LOG>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

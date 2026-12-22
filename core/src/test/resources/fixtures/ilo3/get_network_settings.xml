@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<GET_NETWORK_SETTINGS>
+    <ENABLE_NIC VALUE="Y"/>
+    <SHARED_NETWORK_PORT VALUE="Y"/>
+    <VLAN_ENABLED VALUE="N"/>
+    <VLAN_ID VALUE="0"/>
+    <SPEED_AUTOSELECT VALUE="Y"/>
+    <NIC_SPEED VALUE="Automatic"/>
+    <FULL_DUPLEX VALUE="Automatic"/>
+    <DHCP_ENABLE VALUE="Y"/>
+    <DHCP_GATEWAY VALUE="Y"/>
+    <DHCP_DNS_SERVER VALUE="Y"/>
+    <DHCP_WINS_SERVER VALUE="Y"/>
+    <DHCP_STATIC_ROUTE VALUE="Y"/>
+    <DHCP_DOMAIN_NAME VALUE="Y"/>
+    <DHCP_SNTP_SETTINGS VALUE="Y"/>
+    <REG_WINS_SERVER VALUE="Y"/>
+    <REG_DDNS_SERVER VALUE="Y"/>
+    <PING_GATEWAY VALUE="Y"/>
+    <MAC_ADDRESS VALUE="00:00:00:00:00:00"/>
+    <IP_ADDRESS VALUE="192.168.1.238"/>
+    <SUBNET_MASK VALUE="255.255.255.0"/>
+    <GATEWAY_IP_ADDRESS VALUE="192.168.1.1"/>
+    <DNS_NAME VALUE="ILO0----------1"/>
+    <DOMAIN_NAME VALUE=""/>
+    <PRIM_DNS_SERVER VALUE="8.8.8.8"/>
+    <SEC_DNS_SERVER VALUE="0.0.0.0"/>
+    <TER_DNS_SERVER VALUE="0.0.0.0"/>
+    <PRIM_WINS_SERVER VALUE="0.0.0.0"/>
+    <SEC_WINS_SERVER VALUE="0.0.0.0"/>
+    <SNTP_SERVER1 VALUE=""/>
+    <SNTP_SERVER2 VALUE=""/>
+    <TIMEZONE VALUE="Atlantic/Reykjavik"/>
+    <STATIC_ROUTE_1 DEST="0.0.0.0"
+                    MASK="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+    <STATIC_ROUTE_2 DEST="0.0.0.0"
+                    MASK="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+    <STATIC_ROUTE_3 DEST="0.0.0.0"
+                    MASK="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+</GET_NETWORK_SETTINGS>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

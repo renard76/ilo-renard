@@ -1,0 +1,82 @@
+plugins {
+    id 'application'
+}
+
+version = '1.3.2'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+application {
+    mainClass = 'eu.lerenard.ilo.desktop.DesktopApp'
+    applicationName = 'ilo-renard'
+}
+
+dependencies {
+    implementation project(':core')
+    implementation 'com.formdev:flatlaf:3.6.1'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+test {
+    useJUnit()
+    systemProperty 'java.awt.headless', 'true'
+    jvmArgs '-Duser.language=fr', '-Duser.country=FR'
+}
+
+// JAR exécutable unique (Linux et Windows : « java -jar iLO-Renard-Desktop-<version>.jar »).
+// Les signatures des JAR BouncyCastle sont retirées : elles ne survivent pas à la fusion.
+tasks.register('desktopJar', Jar) {
+    group = 'build'
+    description = 'JAR exécutable unique de l\'application de bureau'
+    archiveFileName = "iLO-Renard-Desktop-${project.version}.jar"
+    manifest {
+        attributes 'Main-Class': 'eu.lerenard.ilo.desktop.DesktopApp',
+                   'Multi-Release': 'true'
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    dependsOn configurations.runtimeClasspath
+    from sourceSets.main.output
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    exclude 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA', 'META-INF/*.EC', 'module-info.class'
+    from(rootProject.file('dist/icons/ilo-renard.png')) {
+        into 'icons'
+    }
+}
+
+// Livraison Linux : ZIP avec JAR, scripts, icônes et LISEZMOI (dossier dist/ de la racine du projet).
+// Windows : dist/build-windows.sh produit l'installateur .exe et le ZIP portable (voir dist/windows/LISEZMOI.txt).
+def desktopVersion = project.version
+def distDir = rootProject.file('dist')
+
+tasks.register('desktopDistLinux', Zip) {
+    group = 'distribution'
+    description = 'ZIP de livraison Linux'
+    dependsOn tasks.named('desktopJar')
+    archiveFileName = "iLO-Renard-Desktop-${desktopVersion}-linux.zip"
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    into('iLO-Renard-linux') {
+        from(tasks.named('desktopJar'))
+        from(distDir.toPath().resolve('linux').toFile()) {
+            exclude '*.sh', 'ilo-renard'
+        }
+        from(distDir.toPath().resolve('linux').toFile()) {
+            include '*.sh', 'ilo-renard'
+            fileMode = 0755
+        }
+    }
+}
+
+tasks.register('desktopDist') {
+    group = 'distribution'
+    description = 'Produit le ZIP Linux dans desktop/build/distributions/'
+    dependsOn 'desktopDistLinux'
+}

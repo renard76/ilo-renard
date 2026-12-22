@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="core_primary">#006899</color>
+    <color name="core_primary_dark">#00537A</color>
+    <color name="core_accent">#006895</color>
+    <color name="core_canvas">#F1F6FA</color>
+    <color name="core_surface">#FFFFFF</color>
+    <color name="core_outline">#D4E1EA</color>
+    <color name="core_text">#152938</color>
+    <color name="core_text_secondary">#475E70</color>
+    <color name="core_notice">#E3EFF6</color>
+    <color name="core_nav_feedback">#18006895</color>
+    <color name="core_power_on">#207042</color>
+    <color name="core_power_off">#536879</color>
+    <color name="core_power_error">#AD2835</color>
+    <color name="core_power_checking">#65798B</color>
+    <color name="core_caution">#8A4B08</color>
+    <color name="core_warning">#AD2835</color>
+    <color name="core_console_bg">#000000</color>
+    <color name="core_console_text">#E0E0E0</color>
+    <color name="core_key_idle">#E0E0E0</color>
+    <color name="core_key_active">#EA580C</color>
+    <color name="core_key_pressed">#BDBDBD</color>
+</resources>

@@ -1,0 +1,371 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<EVENT_LOG DESCRIPTION="iLO 3 Event Log">
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/21/2024 07:46"
+  INITIAL_UPDATE="04/21/2024 07:46"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="APO: Restored power state to standby."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:22"
+  INITIAL_UPDATE="04/29/2024 22:22"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was previously [NOT SET]."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:30"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:30"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="2"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:33"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="3"
+  DESCRIPTION="iLO network link down."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:33"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="3"
+  DESCRIPTION="iLO network link up at 1000 Mbps."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:30"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:30"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 22:30"
+  INITIAL_UPDATE="04/29/2024 22:30"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:12"
+  INITIAL_UPDATE="04/29/2024 23:12"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:59"
+  INITIAL_UPDATE="04/29/2024 23:12"
+  COUNT="4"
+  DESCRIPTION="iLO network link down."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:59"
+  INITIAL_UPDATE="04/29/2024 23:12"
+  COUNT="4"
+  DESCRIPTION="iLO network link up at 1000 Mbps."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:21"
+  INITIAL_UPDATE="04/29/2024 23:12"
+  COUNT="2"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:14"
+  INITIAL_UPDATE="04/29/2024 23:14"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:59"
+  INITIAL_UPDATE="04/29/2024 23:14"
+  COUNT="3"
+  DESCRIPTION="Server power restored."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:20"
+  INITIAL_UPDATE="04/29/2024 23:20"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:21"
+  INITIAL_UPDATE="04/29/2024 23:21"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:34"
+  INITIAL_UPDATE="04/29/2024 23:34"
+  COUNT="1"
+  DESCRIPTION="Browser login: Administrator - 192.168.1.213(DELL-LATI-3500)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:45"
+  INITIAL_UPDATE="04/29/2024 23:45"
+  COUNT="1"
+  DESCRIPTION="Browser login: Administrator - 192.168.1.214(lerenard-xp-pro)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:53"
+  INITIAL_UPDATE="04/29/2024 23:53"
+  COUNT="1"
+  DESCRIPTION="Browser login: Administrator - 192.168.1.214(lerenard-xp-pro)."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:59"
+  INITIAL_UPDATE="04/29/2024 23:59"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/29/2024 23:59"
+  INITIAL_UPDATE="04/29/2024 23:59"
+  COUNT="1"
+  DESCRIPTION="Host server reset by: Administrator."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 00:17"
+  INITIAL_UPDATE="04/30/2024 00:17"
+  COUNT="1"
+  DESCRIPTION="Browser logout: Administrator - 192.168.1.214(lerenard-xp-pro)."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 00:28"
+  INITIAL_UPDATE="04/30/2024 00:28"
+  COUNT="1"
+  DESCRIPTION="Browser logout: Administrator - 192.168.1.214(lerenard-xp-pro)."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 00:31"
+  INITIAL_UPDATE="04/30/2024 00:31"
+  COUNT="1"
+  DESCRIPTION="Power-Off signal sent to host server by: Administrator."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 00:31"
+  INITIAL_UPDATE="04/30/2024 00:31"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 00:31"
+  INITIAL_UPDATE="04/30/2024 00:31"
+  COUNT="1"
+  DESCRIPTION="Server power removed."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 01:01"
+  INITIAL_UPDATE="04/30/2024 01:01"
+  COUNT="1"
+  DESCRIPTION="Browser logout: Administrator - 192.168.1.213(DELL-LATI-3500)."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="04/30/2024 16:44"
+  INITIAL_UPDATE="04/30/2024 16:44"
+  COUNT="1"
+  DESCRIPTION="iLO network link down."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="05/01/2024 19:57"
+  INITIAL_UPDATE="05/01/2024 19:57"
+  COUNT="1"
+  DESCRIPTION="iLO network link up at 1000 Mbps."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Power restored to iLO."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="APO: Restored power state to standby."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="[NOT SET] "
+  INITIAL_UPDATE="[NOT SET] "
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="05/01/2024 20:36"
+  INITIAL_UPDATE="05/01/2024 20:36"
+  COUNT="1"
+  DESCRIPTION="On-board clock set; was 01/01/1970  00:03:37."
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="iLO 3"
+  LAST_UPDATE="05/01/2024 22:53"
+  INITIAL_UPDATE="05/01/2024 22:53"
+  COUNT="1"
+  DESCRIPTION="iLO network link up at 1000 Mbps."
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="iLO 3"
+  LAST_UPDATE="05/01/2024 23:12"
+  INITIAL_UPDATE="05/01/2024 23:12"
+  COUNT="1"
+  DESCRIPTION="Server reset."
+ />
+ </EVENT_LOG>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<CSR_CERT_SETTINGS>
+    <CSR_USE_CERT_2048PKEY VALUE = "NO"/>
+    <CSR_USE_CERT_CUSTOM_SUBJECT VALUE = "NO"/>
+    <CSR_USE_CERT_FQDN VALUE = "NO"/>
+    <CSR_SUBJECT_COMMON_NAME VALUE = "ILOREDACTED00"/>
+    <CSR_SUBJECT_COUNTRY VALUE = "US"/>
+    <CSR_SUBJECT_STATE VALUE = "Texas"/>
+    <CSR_SUBJECT_LOCATION VALUE = "Houston"/>
+    <CSR_SUBJECT_ORG_NAME VALUE = "Hewlett-Packard Company"/>
+    <CSR_SUBJECT_ORGUNIT_NAME VALUE = "ISS"/>
+</CSR_CERT_SETTINGS>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

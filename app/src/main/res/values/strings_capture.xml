@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="capture_button">Capture</string>
+    <string name="capture_record_start">Record</string>
+    <string name="capture_record_stop">Stop</string>
+    <string name="capture_recording">● REC %1$ds</string>
+    <string name="capture_no_frame">No image to capture</string>
+    <string name="capture_saved">Saved file: %1$s</string>
+    <string name="capture_failed">Failed to save capture</string>
+    <string name="mouse_calibrate_button">Calibrate mouse</string>
+    <string name="mouse_calibrate_no_image">No remote image: connect the console first.</string>
+    <string name="mouse_calibrate_confirm">Calibration moves the remote pointer for about 40 seconds: do not touch the screen. The host pointer must be visible in the image.</string>
+    <string name="mouse_calibrate_progress">Calibrating the mouse… %1$d %%</string>
+    <string name="mouse_calibrate_done">Mouse calibrated: the remote pointer now follows your finger.</string>
+    <string name="mouse_mode_absolute">Mouse: absolute</string>
+    <string name="mouse_mode_relative">Mouse: touchpad</string>
+    <string name="mouse_mode_unsupported">This controller only supports the touchpad mouse.</string>
+    <string name="mouse_mode_absolute_hint">Absolute mouse: the remote pointer goes where you touch. Switch back if the host does not follow.</string>
+    <string name="mouse_mode_relative_hint">Touchpad mouse: drag to move the remote pointer.</string>
+</resources>

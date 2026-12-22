@@ -1,0 +1,147 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<EVENT_LOG DESCRIPTION="Integrated Management Log">
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="12/29/2023 22:25"
+  INITIAL_UPDATE="12/29/2023 22:25"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="12/31/2023 15:54"
+  INITIAL_UPDATE="12/31/2023 15:54"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="12/31/2023 16:42"
+  INITIAL_UPDATE="12/31/2023 16:18"
+  COUNT="3"
+  DESCRIPTION="POST Error: 1779-Drive Array Controller Detects Replacement Drives"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/01/2024 04:44"
+  INITIAL_UPDATE="01/01/2024 04:41"
+  COUNT="2"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/07/2024 21:57"
+  INITIAL_UPDATE="01/07/2024 21:57"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/07/2024 22:10"
+  INITIAL_UPDATE="01/07/2024 22:10"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Informational"
+  CLASS="Maintenance"
+  LAST_UPDATE="01/08/2024 18:39"
+  INITIAL_UPDATE="01/08/2024 18:39"
+  COUNT="1"
+  DESCRIPTION="Maintenance note: 3"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/08/2024 20:08"
+  INITIAL_UPDATE="01/08/2024 20:08"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/09/2024 17:44"
+  INITIAL_UPDATE="01/09/2024 17:08"
+  COUNT="5"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/09/2024 20:41"
+  INITIAL_UPDATE="01/09/2024 20:29"
+  COUNT="3"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/10/2024 17:47"
+  INITIAL_UPDATE="01/10/2024 17:47"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+ <EVENT
+  SEVERITY="Caution"
+  CLASS="POST Message"
+  LAST_UPDATE="01/11/2024 20:41"
+  INITIAL_UPDATE="01/11/2024 20:41"
+  COUNT="1"
+  DESCRIPTION="POST Error: 1785-Drive Array not Configured"
+ />
+</EVENT_LOG>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.23">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

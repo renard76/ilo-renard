@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="core_nav_servers">Servers</string>
+    <string name="core_nav_power_checking">Reading power…</string>
+    <string name="core_nav_remote">Remote access</string>
+    <string name="core_nav_monitoring">Server monitoring</string>
+    <string name="core_nav_control">Power and boot</string>
+    <string name="core_nav_management">iLO management</string>
+</resources>

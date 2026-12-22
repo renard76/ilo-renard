@@ -1,0 +1,20 @@
+# Build
+build/
+.gradle/
+*.class
+local.properties
+.idea/
+*.iml
+# Signing and secrets: never commit
+*.keystore
+*.jks
+*.pass
+*.pfx
+*.p12
+.env
+# Release artefacts go to GitHub Releases, not git
+*.apk
+*.exe
+*.deb
+*.zip
+*.flatpak

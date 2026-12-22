@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="capture_button">Capture</string>
+    <string name="capture_record_start">Enregistrer</string>
+    <string name="capture_record_stop">Arrêter</string>
+    <string name="capture_recording">● REC %1$ds</string>
+    <string name="capture_no_frame">Aucune image à capturer</string>
+    <string name="capture_saved">Fichier enregistré : %1$s</string>
+    <string name="capture_failed">Échec de l’enregistrement de la capture</string>
+    <string name="mouse_calibrate_button">Calibrer la souris</string>
+    <string name="mouse_calibrate_no_image">Aucune image distante : connectez d\'abord la console.</string>
+    <string name="mouse_calibrate_confirm">Le calibrage déplace le pointeur distant pendant environ 40 secondes : ne touchez pas l\'écran. Le pointeur de l\'hôte doit être visible dans l\'image.</string>
+    <string name="mouse_calibrate_progress">Calibrage de la souris… %1$d %%</string>
+    <string name="mouse_calibrate_done">Souris calibrée : le pointeur distant suit maintenant votre doigt.</string>
+    <string name="mouse_mode_absolute">Souris : absolue</string>
+    <string name="mouse_mode_relative">Souris : pavé tactile</string>
+    <string name="mouse_mode_unsupported">Ce contrôleur ne gère que la souris en pavé tactile.</string>
+    <string name="mouse_mode_absolute_hint">Souris absolue : le pointeur distant va là où vous touchez. Revenez au pavé tactile si l\'hôte ne suit pas.</string>
+    <string name="mouse_mode_relative_hint">Souris en pavé tactile : glissez pour déplacer le pointeur distant.</string>
+</resources>

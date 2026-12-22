@@ -1,0 +1,41 @@
+# Manifeste Flatpak d'iLO Renard pour une distribution HORS Flathub (fichier .flatpak ou dépôt perso).
+# Il embarque le JAR déjà compilé par Gradle ; Flathub exige au contraire une compilation depuis les sources.
+app-id: eu.lerenard.ILORenard
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.openjdk17
+command: ilo-renard
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=x11
+  - --filesystem=xdg-download:ro
+modules:
+  - name: openjdk
+    buildsystem: simple
+    build-commands:
+      - /usr/lib/sdk/openjdk17/install.sh
+  - name: ilo-renard
+    buildsystem: simple
+    build-commands:
+      - install -Dm644 iLO-Renard-Desktop.jar /app/share/ilo-renard/iLO-Renard-Desktop.jar
+      - install -Dm755 ilo-renard.sh /app/bin/ilo-renard
+      - install -Dm644 eu.lerenard.ILORenard.desktop /app/share/applications/eu.lerenard.ILORenard.desktop
+      - install -Dm644 eu.lerenard.ILORenard.metainfo.xml /app/share/metainfo/eu.lerenard.ILORenard.metainfo.xml
+      - install -Dm644 eu.lerenard.ILORenard.svg /app/share/icons/hicolor/scalable/apps/eu.lerenard.ILORenard.svg
+      - install -Dm644 eu.lerenard.ILORenard.png /app/share/icons/hicolor/256x256/apps/eu.lerenard.ILORenard.png
+    sources:
+      - type: file
+        path: iLO-Renard-Desktop.jar
+      - type: file
+        path: ilo-renard.sh
+      - type: file
+        path: eu.lerenard.ILORenard.desktop
+      - type: file
+        path: eu.lerenard.ILORenard.metainfo.xml
+      - type: file
+        path: eu.lerenard.ILORenard.svg
+      - type: file
+        path: eu.lerenard.ILORenard.png

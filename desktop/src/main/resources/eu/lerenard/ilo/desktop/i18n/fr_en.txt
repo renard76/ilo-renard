@@ -1,0 +1,218 @@
+# français<TAB>anglais ; {n} = arguments ; \n = saut de ligne
+   |   iLO : moyenne {0} W, max {1} W	   |   iLO: average {0} W, max {1} W
+(réponse non affichable : {0})	(response cannot be displayed: {0})
+Absent	Missing
+Accès	Access
+Accès LO100 :	LO100 access:
+Accès à l'alimentation LO100	LO100 power access
+Actualisation	Refresh
+Actualisation automatique toutes les {0} s	Automatic refresh every {0} s
+Actualiser	Refresh
+Adresse	Address
+Adresse (IP ou nom)	Address (IP or name)
+Adresse IPv4	IPv4 address
+Adresse MAC	MAC address
+Aide	Help
+Ajouter un serveur	Add server
+Aligner le pointeur, calibrer la vitesse, inverser l'axe vertical	Align the pointer, calibrate its speed, invert the vertical axis
+Alimentation	Power
+Alimentation : illisible	Power: unreadable
+Alimentation : {0}	Power: {0}
+Alimentations	Power supplies
+Allumage seul	Power on only
+Allumé	On
+Annuler	Cancel
+Annuler le calibrage	Cancel calibration
+Arrêt ACPI	ACPI shutdown
+Aucun capteur lu.	No sensor read.
+Aucune empreinte confirmée	No fingerprint confirmed
+Aucune empreinte de certificat épinglée pour ce serveur : modifier le profil pour la confirmer	No certificate fingerprint is pinned for this server: edit the profile to confirm it
+Aucune image distante : connectez la console d'abord.	No remote image: connect the console first.
+Avertissement	Warning
+Calibrage	Calibration
+Calibrage de la souris… {0} %	Calibrating the mouse… {0} %
+Calibrer la vitesse du pointeur…	Calibrate pointer speed…
+Capteur	Sensor
+Capteurs	Sensors
+Capteurs lus	Sensors read
+Capteurs sans mesure	Sensors without a measurement
+Catégorie	Category
+Ce choix s'applique au prochain coffre créé. Pour l'appliquer aux mots de passe déjà enregistrés, utilisez « Supprimer tous les mots de passe enregistrés » puis enregistrez-les de nouveau.	This choice applies to the next vault created. To apply it to passwords already saved, use "Delete all saved passwords" and then save them again.
+Ce profil LO100 contient une empreinte TLS : vérifier le type de contrôleur et corriger le profil avant toute connexion en clair.	This LO100 profile contains a TLS fingerprint: check the controller type and fix the profile before any cleartext connection.
+Ce profil LO100 contient une empreinte TLS. Corriger le profil avant d’ouvrir la console en clair.	This LO100 profile contains a TLS fingerprint. Fix the profile before opening the console in cleartext.
+Certificat TLS	TLS certificate
+Certificat modifié et refusé : actualisation suspendue (Actualiser pour réessayer).	Certificate changed and refused: refresh suspended (click Refresh to retry).
+Cette action n'existe pas pour ce type de contrôleur	This action does not exist for this controller type
+Chargement…	Loading…
+Commande RIBCL qui modifie l'état :\n{0}	RIBCL command that changes the state:\n{0}
+Commande refusée : {0}	Command refused: {0}
+Commandes d'alimentation (temporaires)	Power commands (temporary)
+Confirmer d'abord l'empreinte du certificat.	Confirm the certificate fingerprint first.
+Confirmer l'empreinte du certificat de cet iLO (« Récupérer l'empreinte »).	Confirm this iLO's certificate fingerprint ("Fetch the fingerprint").
+Connexion impossible à {0} : {1}	Cannot connect to {0}: {1}
+Connexion réussie · serveur {0}	Connection successful · server {0}
+Connexion à {0}…	Connecting to {0}…
+Console	Console
+Console KVM…	KVM console…
+Console — {0} ({1})	Console — {0} ({1})
+Consommation	Power usage
+Consommation : 	Power usage: 
+Contrôleur LO100	LO100 controller
+Contrôleur détecté	Detected controller
+Couper immédiatement l'alimentation, sans arrêt propre. Risque de perte de données.	Cut the power immediately, without a clean shutdown. Risk of data loss.
+Coupure forcée	Forced power off
+Date	Date
+Date du firmware	Firmware date
+Demander un arrêt propre. L'arrêt dépend de la prise en charge par le système d'exploitation.	Request a clean shutdown. Whether it happens depends on operating system support.
+Demander une phrase secrète pour les nouveaux mots de passe enregistrés	Ask for a passphrase for newly saved passwords
+Dernière actualisation à {0} — toutes les {1} s	Last refresh at {0} — every {1} s
+Dernière lecture	Last reading
+Dernière lecture réussie à {0}	Last successful reading at {0}
+Description	Description
+Disques	Drives
+Domaine	Domain
+Dossier de configuration	Configuration folder
+Décochez si l'hôte ne suit pas le pointeur (BIOS, système sans pilote de souris absolue).	Untick if the host does not follow the pointer (BIOS, system without an absolute mouse driver).
+Défaillant	Failed
+Dégradé	Degraded
+Démarrage	Boot
+Démarrer	Power on
+Détails	Details
+Détecter	Detect
+Détection de {0}…	Detecting {0}…
+Détection impossible : {0}	Detection failed: {0}
+Empreinte	Fingerprint
+En attente de la première lecture…	Waiting for the first reading…
+Enregistrement impossible : {0}	Cannot save: {0}
+Enregistrer	Save
+Enregistrer (chiffré, phrase secrète maître)	Save (encrypted, master passphrase)
+Enregistrer le mot de passe (chiffré)	Save the password (encrypted)
+Envoi de l'ordre « {0} »…	Sending the "{0}" order…
+Envoi de « {0} »…	Sending "{0}"…
+Envoi…	Sending…
+Envoyer	Send
+Erreur	Error
+Erreur : {0}	Error: {0}
+Exemples de lectures du catalogue…	Examples of catalog reads…
+Explorateur RIBCL	RIBCL Explorer
+Firmware	Firmware
+Firmware : 	Firmware: 
+Fuseau horaire	Time zone
+Gravité	Severity
+Génération du contrôleur non reconnue par cette version.	Controller generation not recognized by this version.
+Génération non prise en charge	Generation not supported
+Historique de cette session ({0} mesures) : min {1} W · moyenne {2} W · max {3} W	History of this session ({0} samples): min {1} W · average {2} W · max {3} W
+Hors seuil	Out of range
+IPMI 2.0 (UDP 623), lecture seule	IPMI 2.0 (UDP 623), read-only
+Identifiants refusés par l'iLO : {0}	Credentials refused by the iLO: {0}
+Images ISO (*.iso)	ISO images (*.iso)
+Inconnu	Unknown
+Information	Information
+Journal IML (serveur)	IML log (server)
+Journal d'événements système (SEL)	System event log (SEL)
+Journal de l'iLO	iLO log
+Journaux	Logs
+L'accès aux commandes est limité à cette fenêtre.	Commands are only available in this window.
+L'adresse est obligatoire.	The address is required.
+L'envoi de l'ordre « {0} » n'a pas été confirmé.	Sending the "{0}" order was not confirmed.
+L'iLO a refusé la commande : {0} {1}	The iLO refused the command: {0} {1}
+L'utilisateur est obligatoire.	The user name is required.
+LO100 (IPMI, sans certificat TLS)	LO100 (IPMI, no TLS certificate)
+La phrase secrète doit faire au moins 8 caractères.	The passphrase must be at least 8 characters long.
+Le calibrage déplace le pointeur distant pendant environ 40 secondes : ne touchez pas à la souris. Le pointeur de l'hôte doit être visible dans l'image. Continuer ?	Calibration moves the remote pointer for about 40 seconds: do not touch the mouse. The host pointer must be visible in the image. Continue?
+Le certificat est identique à l'empreinte épinglée.	The certificate matches the pinned fingerprint.
+Le coffre est verrouillé.	The vault is locked.
+Le coffre existe déjà.	The vault already exists.
+Le nom est obligatoire.	The name is required.
+Lecture seule	Read-only
+Lecture seule : aucune modification du réseau de l'iLO depuis cette application.	Read-only: this application does not change the iLO network settings.
+Les identifiants du profil sont ajoutés ; toute écriture demande deux confirmations.	The profile credentials are added; any write asks for two confirmations.
+Licence	License
+Masque	Subnet mask
+Matériel / BIOS	Hardware / BIOS
+Mesures	Measurements
+Mettre le serveur sous tension.	Turn the server on.
+Modifier le serveur	Edit server
+Modèle	Model
+Mot de passe	Password
+Mot de passe absent : actualisation suspendue (Actualiser pour réessayer).	Password missing: refresh suspended (click Refresh to retry).
+Mot de passe enregistré illisible pour ce serveur.	The saved password for this server is unreadable.
+Mot de passe non enregistré : phrase secrète non définie.	Password not saved: no passphrase set.
+Mot de passe non enregistré : {0}	Password not saved: {0}
+Mot de passe…	Password…
+Mots de passe	Passwords
+Média virtuel	Virtual media
+Mémoire	Memory
+NIC activée	NIC enabled
+Nb	Count
+Nom	Name
+Nom DNS	DNS name
+Non disponible pour ce contrôleur : souris relative uniquement.	Not available for this controller: relative mouse only.
+Options	Options
+Ordre « {0} » envoyé. Seule l'actualisation indique l'état du serveur.	Order "{0}" sent. Only a refresh shows the server state.
+Oublier le calibrage	Forget calibration
+Ouvrir la console LO100\n{0}	Open the LO100 console\n{0}
+Ouvrir le dossier de configuration	Open the configuration folder
+Paramètre	Setting
+Passerelle	Gateway
+Port partagé	Shared port
+Processeur	Processor
+Processeur de gestion	Management processor
+Processeurs	Processors
+Redondance des alimentations	Power supply redundancy
+Redondance des ventilateurs	Fan redundancy
+Renseigner utilisateur et mot de passe.	Enter the user name and password.
+Route statique	Static route
+Récupérer l'empreinte du certificat	Fetch the certificate fingerprint
+Régulateurs de tension	Voltage regulators
+Réparé	Repaired
+Réseau	Network
+Saisir d'abord l'adresse.	Enter the address first.
+Saisir un mot de passe pour pouvoir l'enregistrer.	Enter a password to be able to save it.
+Saisir à nouveau le mot de passe.	Enter the password again.
+Sans objet : le LO100 est lu en HTTP clair et IPMI chiffré, sans certificat TLS	Not applicable: the LO100 is read over cleartext HTTP and encrypted IPMI, with no TLS certificate
+Santé	Health
+Santé : {0}	Health: {0}
+Santé matérielle non disponible (serveur éteint ou non prise en charge).	Hardware health is not available (server off or not supported).
+Serveur	Server
+Serveurs	Servers
+Source	Source
+Souris absolue (le pointeur distant suit exactement le pointeur local)	Absolute mouse (the remote pointer follows the local pointer exactly)
+Souris calibrée : le pointeur distant suit maintenant le pointeur local.	Mouse calibrated: the remote pointer now follows the local pointer.
+Souris ▾	Mouse ▾
+Sous tension (cumul)	Powered on (total)
+Statut {0} : {1}	Status {0}: {1}
+Stockage	Storage
+Supprimer tous les mots de passe enregistrés ? Ils seront redemandés à la prochaine ouverture de chaque serveur.	Delete all saved passwords? They will be asked again the next time each server is opened.
+Supprimer tous les mots de passe enregistrés…	Delete all saved passwords…
+Température	Temperature
+Températures	Temperatures
+Test	Test
+Test en cours…	Testing…
+Tester la connexion (lecture seule)	Test the connection (read-only)
+Toutes les gravités	All severities
+Type	Type
+Une image ISO locale est déjà montée.	A local ISO image is already mounted.
+Utilisateur	User
+Valeur	Value
+Ventilateur	Fan
+Ventilateurs	Fans
+Vitesse	Speed
+Vue d'ensemble	Overview
+allumé	on
+dernières données du {0} conservées	last data from {0} kept
+modèle inconnu	unknown model
+pas de mesure	no measurement
+{0} ({1} avec mesure)	{0} ({1} with a measurement)
+{0} / {1} événements	{0} / {1} events
+« {0} » envoyé.	"{0}" sent.
+À détecter	To detect
+À propos	About
+Échec : {0}	Failed: {0}
+Échec du chargement	Loading failed
+Élément	Item
+État	Status
+État : {0}   ·   Consommation : {1}	Status: {0}   ·   Power usage: {1}
+État : —	Status: —
+Éteint	Off
+éteint	off

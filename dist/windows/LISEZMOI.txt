@@ -1,0 +1,63 @@
+iLO Renard (bureau) - Windows
+=============================
+
+Application pour piloter les HP iLO 2, iLO 3 et LO100 (iLO 4 et suivantes ne sont pas prises en charge).
+Windows 10 ou 11, 64 bits. AUCUN Java à installer : l'application embarque son propre runtime Java 17.
+
+
+Deux façons de l'obtenir
+------------------------
+1. iLO-Renard-Setup-<version>.exe : installateur. Il installe dans
+   %LOCALAPPDATA%\Programs\iLO Renard (pas besoin d'être administrateur), crée un raccourci dans le menu Démarrer
+   et sur le bureau, et s'enregistre dans « Applications installées » (Paramètres > Applications) pour la
+   désinstallation. Il est aussi possible de désinstaller avec « Désinstaller.exe » dans le dossier d'installation.
+   Installation silencieuse : iLO-Renard-Setup-<version>.exe /S (dossier : /D=C:\chemin, en dernier argument)
+2. iLO-Renard-<version>-windows-portable.zip : extraire le dossier « iLO Renard » où vous voulez (clé USB, bureau...)
+   puis double-cliquer sur « iLO Renard.exe ». Rien n'est écrit dans le registre. Gardez ensemble les trois éléments :
+   « iLO Renard.exe », « app » et « runtime ».
+
+Ligne de commande (dans cmd ou PowerShell) :
+   "iLO Renard.exe" --version       affiche la version
+   "iLO Renard.exe" --help          affiche l'aide
+   "iLO Renard.exe" --config-dir    affiche le dossier des profils
+(Avec ces options, aucune fenêtre ne s'ouvre et aucun serveur n'est contacté. L'invite de commandes peut rendre la
+main avant la fin de l'affichage : utilisez  start /wait "" "iLO Renard.exe" --version  si besoin.)
+
+
+Profils et mots de passe
+------------------------
+Les profils sont dans %APPDATA%\iLO Renard. Un mot de passe n'est enregistré que si la case « Enregistrer le
+mot de passe (chiffré) » est cochée dans la fiche du serveur (cochée par défaut pour un nouveau serveur) ; il est
+alors chiffré dans secrets.vault, avec une clé locale (vault.key) ou une phrase secrète (Options > Mots de passe).
+La désinstallation conserve vos profils et mots de passe, sauf si vous répondez « Oui » à la question posée à la
+fin : dans ce cas tout %APPDATA%\iLO Renard est supprimé.
+Média virtuel : sélectionnez une image ISO locale ; elle est montée en lecture seule. La fonction
+nécessite les droits et la licence de média virtuel sur le contrôleur. Sur LO100, celui-ci doit aussi
+pouvoir joindre le poste sur le réseau. Réservez ce protocole non chiffré à un réseau de gestion isolé.
+
+Souris : iLO 2 = souris absolue (le pointeur distant suit exactement le pointeur local ; menu « Souris » de la console
+pour la désactiver si l'hôte ne suit pas). LO100 et iLO 3 = souris relative : « Souris > Calibrer la vitesse du pointeur »
+mesure l'accélération de l'hôte pour que les deux pointeurs coïncident (le pointeur de l'hôte doit être visible dans l'image).
+
+LO100 : l'alimentation est verrouillée par défaut. Autorisez temporairement l'allumage seul ou les
+commandes d'alimentation dans le tableau de bord. L'arrêt ACPI demande un arrêt à l'OS ;
+l'arrêt forcé coupe directement l'alimentation.
+
+Console : la résolution est déterminée par l'hôte distant. Les choix d'affichage modifient le rendu
+local, sans changer le mode vidéo du serveur.
+
+Avertissement SmartScreen
+-------------------------
+Ces fichiers ne sont pas signés : Windows SmartScreen peut afficher un avertissement.
+Pour vérifier l'intégrité du fichier reçu, comparez sa somme SHA-256 (fichier SHA256SUMS ; commande PowerShell :
+Get-FileHash <fichier>).
+
+
+Compatibilité Windows
+---------------------
+Le paquet est construit sous Linux. Sur ce poste, Wine sert aux essais de lancement ; il ne remplace
+pas une validation sur un PC Windows.
+
+Reconstruction : dist/build-windows.sh [JAR] [dossier-de-sortie] (depuis Linux ; télécharge le JDK 17 Windows
+Temurin, vérifie sa somme SHA-256, construit le runtime avec jlink, le lanceur avec mingw-w64 et l'installateur
+avec NSIS).

@@ -1,0 +1,51 @@
+plugins {
+    id 'java-library'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+dependencies {
+    api 'org.bouncycastle:bcprov-jdk18on:1.87'
+    api 'org.bouncycastle:bctls-jdk18on:1.87'
+    api 'org.bouncycastle:bcutil-jdk18on:1.87'
+    // LO100 : IPMI 2.0 (RMCP+, UDP 623), Java 8, sans dépendance d'exécution. Les types de la
+    // bibliothèque ne sont pas exposés par l'API du cœur : implementation suffit.
+    implementation 'org.metricshub:ipmi-java:2.3.00'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+// Tests unitaires hors ligne : les tests du paquet "live" sont exclus.
+test {
+    useJUnit()
+    exclude '**/live/**'
+    // Les assertions de texte attendent le français ; la langue de l'interface est testée à part.
+    jvmArgs '-Duser.language=fr', '-Duser.country=FR'
+}
+
+// Tests en direct, lecture seule, uniquement si ILO_LIVE=1. Voir SafetyGuard.
+tasks.register('liveTest', Test) {
+    description = 'Tests en direct (lecture seule) contre les iLO de laboratoire'
+    group = 'verification'
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+    useJUnit()
+    include '**/live/**'
+    onlyIf { System.getenv('ILO_LIVE') == '1' }
+    ['ILO_LIVE', 'ILO2_HOST', 'ILO3_HOST', 'LO100_HOST', 'ILO_USER', 'ILO_PASSWORD',
+        'LO100_USER', 'LO100_PASSWORD', 'LO100_LIVE_MEDIA'].each { k ->
+        def v = System.getenv(k)
+        if (v != null) environment k, v
+    }
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+        showStandardStreams = true
+    }
+    outputs.upToDateWhen { false }
+}

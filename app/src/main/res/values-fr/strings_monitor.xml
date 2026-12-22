@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="monitor_fleet_title">Surveillance des serveurs</string>
+    <string name="monitor_settings">Réglages de surveillance</string>
+    <string name="monitor_settings_title">Surveillance en arrière-plan</string>
+    <string name="monitor_enabled">Activer les alertes en arrière-plan</string>
+    <string name="monitor_settings_explanation">La surveillance est désactivée par défaut. Les contrôleurs sont interrogés en lecture seule, au plus une fois par intervalle choisi.</string>
+    <string name="monitor_threshold">Seuil de température (°C)</string>
+    <string name="monitor_threshold_hint">80</string>
+    <string name="monitor_invalid_threshold">Saisissez un seuil supérieur à 0 et inférieur ou égal à 200 °C.</string>
+    <string name="monitor_interval">Intervalle (minutes)</string>
+    <string name="monitor_save">Enregistrer</string>
+    <string name="monitor_permission_denied">Les alertes sont désactivées : autorisez les notifications dans les réglages Android pour les activer.</string>
+    <string name="monitor_channel">Alertes serveurs</string>
+    <string name="monitor_no_servers">Aucun serveur enregistré.</string>
+    <string name="monitor_generation">Génération : %1$s</string>
+    <string name="monitor_loading">Lecture des mesures…</string>
+    <string name="monitor_unknown">Inconnue</string>
+    <string name="monitor_celsius">%1$.1f °C</string>
+    <string name="monitor_summary">Alimentation : %1$s · Température max. : %2$s · Alertes : %3$d · Lecture : %4$s</string>
+    <string name="monitor_error">Erreur de lecture : %1$s</string>
+    <string name="monitor_list_access">Surveiller tous les serveurs</string>
+    <string name="monitor_age_seconds">%1$d s</string>
+    <string name="monitor_power_on">Allumé</string>
+    <string name="monitor_power_off">Éteint</string>
+    <string name="monitor_alert_power">Alimentation passée de %1$s à %2$s.</string>
+    <string name="monitor_alert_critical">Santé critique.</string>
+    <string name="monitor_alert_degraded">Santé dégradée.</string>
+    <string name="monitor_alert_health_recovered">Santé rétablie.</string>
+    <string name="monitor_alert_temperature">Température supérieure au seuil : %1$.1f °C.</string>
+    <string name="monitor_alert_temperature_recovered">Température revenue sous le seuil.</string>
+    <string name="monitor_alert_unreachable">Serveur injoignable après trois lectures.</string>
+    <string name="monitor_alert_reconnected">Connexion rétablie.</string>
+    <string name="monitor_watts">Puissance : %1$.1f W</string>
+</resources>

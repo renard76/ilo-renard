@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="console_layout_title">Server keyboard layout</string>
+    <string name="console_layout_qwerty">QWERTY (US)</string>
+    <string name="console_layout_azerty">AZERTY (FR)</string>
+    <string name="console_layout_unsupported">This text contains a character not supported by this remote keyboard.</string>
+    <string name="console_key_backspace">Backspace</string>
+    <string name="console_key_enter">Enter</string>
+    <string name="console_ilo3_keyboard_hint">Keyboard not working? On iLO 3, enable “persistent keyboard and mouse” (Power Management → Settings), then restart the server.</string>
+</resources>

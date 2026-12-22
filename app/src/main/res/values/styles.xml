@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IloRenard" parent="Theme.IloRenard.Base" />
+
+    <style name="Theme.IloRenard.Base" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">@color/core_primary</item>
+        <item name="android:colorPrimaryDark">@color/core_primary_dark</item>
+        <item name="android:colorAccent">@color/core_accent</item>
+        <item name="android:windowBackground">@color/core_canvas</item>
+        <item name="android:navigationBarColor">@color/core_primary_dark</item>
+    </style>
+
+    <style name="CoreKeyButton" parent="android:Widget.Material.Button.Small">
+        <item name="android:background">@drawable/core_key_bg</item>
+        <item name="android:textColor">#212121</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:minWidth">44dp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

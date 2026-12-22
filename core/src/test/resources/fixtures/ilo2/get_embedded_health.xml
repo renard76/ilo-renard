@@ -1,0 +1,341 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<GET_EMBEDDED_HEALTH_DATA>
+<FANS>
+   <FAN>
+      <LABEL VALUE = "Fan 1"/>
+      <ZONE VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <SPEED VALUE = "21" UNIT="Percentage"/>
+   </FAN>
+   <FAN>
+      <LABEL VALUE = "Fan 2"/>
+      <ZONE VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <SPEED VALUE = "21" UNIT="Percentage"/>
+   </FAN>
+   <FAN>
+      <LABEL VALUE = "Fan 3"/>
+      <ZONE VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <SPEED VALUE = "21" UNIT="Percentage"/>
+   </FAN>
+   <FAN>
+      <LABEL VALUE = "Fan 4"/>
+      <ZONE VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <SPEED VALUE = "21" UNIT="Percentage"/>
+   </FAN>
+</FANS>
+<TEMPERATURE>
+   <TEMP>
+      <LABEL VALUE = "Temp 1"/>
+      <LOCATION VALUE = "Ambient"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "18" UNIT="Celsius"/>
+      <CAUTION VALUE = "42" UNIT="Celsius"/>
+      <CRITICAL VALUE = "46" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 2"/>
+      <LOCATION VALUE = "CPU 1"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "40" UNIT="Celsius"/>
+      <CAUTION VALUE = "82" UNIT="Celsius"/>
+      <CRITICAL VALUE = "83" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 3"/>
+      <LOCATION VALUE = "CPU 2"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "40" UNIT="Celsius"/>
+      <CAUTION VALUE = "82" UNIT="Celsius"/>
+      <CRITICAL VALUE = "83" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 4"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "36" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 5"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "27" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 6"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "27" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 7"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "27" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 8"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "32" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 9"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "29" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 10"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "32" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 11"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "35" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 12"/>
+      <LOCATION VALUE = "I/O Board 7"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "34" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 13"/>
+      <LOCATION VALUE = "I/O Board 6"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "33" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 14"/>
+      <LOCATION VALUE = "I/O Board 5"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "32" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 15"/>
+      <LOCATION VALUE = "I/O Board 4"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "30" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 16"/>
+      <LOCATION VALUE = "I/O Board 3"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "28" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 17"/>
+      <LOCATION VALUE = "I/O Board 2"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "27" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 18"/>
+      <LOCATION VALUE = "I/O Board 1"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "26" UNIT="Celsius"/>
+      <CAUTION VALUE = "68" UNIT="Celsius"/>
+      <CRITICAL VALUE = "73" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 19"/>
+      <LOCATION VALUE = "CPU"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "26" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 20"/>
+      <LOCATION VALUE = "Memory"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "30" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 21"/>
+      <LOCATION VALUE = "Storage"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "35" UNIT="Celsius"/>
+      <CAUTION VALUE = "60" UNIT="Celsius"/>
+      <CRITICAL VALUE = "65" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 22"/>
+      <LOCATION VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "54" UNIT="Celsius"/>
+      <CAUTION VALUE = "110" UNIT="Celsius"/>
+      <CRITICAL VALUE = "115" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 23"/>
+      <LOCATION VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "41" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+   <TEMP>
+      <LABEL VALUE = "Temp 24"/>
+      <LOCATION VALUE = "System"/>
+      <STATUS VALUE = "Ok"/>
+      <CURRENTREADING VALUE = "36" UNIT="Celsius"/>
+      <CAUTION VALUE = "87" UNIT="Celsius"/>
+      <CRITICAL VALUE = "92" UNIT="Celsius"/>
+   </TEMP>
+</TEMPERATURE>
+<VRM>
+</VRM>
+<POWER_SUPPLIES>
+   <SUPPLY>
+      <LABEL VALUE = "Power Supply 1"/>
+      <STATUS VALUE = "Ok"/>
+   </SUPPLY>
+   <SUPPLY>
+      <LABEL VALUE = "Power Supply 2"/>
+      <STATUS VALUE = "Failed"/>
+   </SUPPLY>
+</POWER_SUPPLIES>
+<DRIVES>
+   <BACKPLANE>
+      <FIRMWARE VERSION="1.16"/>
+      <ENCLOSURE ADDR="224"/>
+    <DRIVE BAY="1"/>
+      <PRODUCT ID="DF146A4941     "/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="2"/>
+      <PRODUCT ID="EF0300FARMU    "/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="3"/>
+      <PRODUCT ID="EF0300FARMU    "/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="4"/>
+      <PRODUCT ID="ST1000DM010-2EP"/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+   </BACKPLANE>
+   <BACKPLANE>
+      <FIRMWARE VERSION="1.16"/>
+      <ENCLOSURE ADDR="226"/>
+    <DRIVE BAY="5"/>
+      <PRODUCT ID="ST1000DM010-2EP"/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="6"/>
+      <PRODUCT ID="ST1000DM010-2EP"/>
+      <DRIVE_STATUS VALUE="Ok"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="7"/>
+      <PRODUCT ID="N/A"/>
+      <DRIVE_STATUS VALUE="Not Present/Not Installed"/>
+      <UID LED="Off"/>
+    <DRIVE BAY="8"/>
+      <PRODUCT ID="N/A"/>
+      <DRIVE_STATUS VALUE="Not Present/Not Installed"/>
+      <UID LED="Off"/>
+   </BACKPLANE>
+</DRIVES>
+<HEALTH_AT_A_GLANCE>
+   <FANS STATUS= "Ok"/>
+   <FANS REDUNDANCY= "Fully Redundant"/>
+   <TEMPERATURE STATUS= "Ok"/>
+   <VRM STATUS= "Ok"/>
+   <POWER_SUPPLIES STATUS= "Ok"/>
+   <POWER_SUPPLIES REDUNDANCY= "Not Redundant"/>
+   <DRIVE STATUS= "Ok"/>
+</HEALTH_AT_A_GLANCE>
+</GET_EMBEDDED_HEALTH_DATA>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

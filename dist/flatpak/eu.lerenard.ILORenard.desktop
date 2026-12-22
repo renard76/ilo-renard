@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=iLO Renard
+GenericName=Remote server console
+Comment=Monitor and control HP iLO 2, iLO 3 and LO100 controllers
+Comment[fr]=Superviser et piloter les contrôleurs HP iLO 2, iLO 3 et LO100
+Exec=ilo-renard
+Icon=eu.lerenard.ILORenard
+Terminal=false
+Categories=System;Network;
+Keywords=ilo;lo100;kvm;ipmi;server;

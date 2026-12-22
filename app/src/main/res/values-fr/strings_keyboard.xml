@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="console_layout_title">Disposition du serveur</string>
+    <string name="console_layout_qwerty">QWERTY (US)</string>
+    <string name="console_layout_azerty">AZERTY (FR)</string>
+    <string name="console_layout_unsupported">Ce texte contient un caractère non pris en charge par ce clavier distant.</string>
+    <string name="console_key_backspace">Retour arrière</string>
+    <string name="console_key_enter">Entrée</string>
+    <string name="console_ilo3_keyboard_hint">Clavier sans effet ? Sur l’iLO 3, activez « clavier et souris persistants » (Gestion de l’alimentation → Paramètres), puis redémarrez le serveur.</string>
+</resources>

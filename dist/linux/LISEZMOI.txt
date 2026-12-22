@@ -1,0 +1,22 @@
+iLO Renard (bureau) - Linux
+===========================
+
+Prérequis : Java 17 ou plus récent (sudo apt install openjdk-17-jre).
+
+Sans installation : ./ilo-renard
+Installation utilisateur (sans sudo) : ./install.sh  (dans ~/.local/share/ilo-renard, entrée de menu « iLO Renard »)
+Désinstallation : ./uninstall.sh
+
+Profils : ~/.config/ilo-renard (un mot de passe n'est enregistré, chiffré, que si la case « Enregistrer le mot de passe » est cochée).
+Compatibilité : iLO 2, iLO 3 et LO100 ; iLO 4 et suivantes ne sont pas prises en charge.
+
+Média virtuel : sélectionnez une image ISO locale ; elle est montée en lecture seule. La fonction
+nécessite les droits et la licence de média virtuel sur le contrôleur. Sur LO100, celui-ci doit aussi
+pouvoir joindre le poste sur le réseau. Réservez ce protocole non chiffré à un réseau de gestion isolé.
+
+LO100 : l'alimentation est verrouillée par défaut. Autorisez temporairement l'allumage seul ou les
+commandes d'alimentation dans le tableau de bord. L'arrêt ACPI demande un arrêt à l'OS ;
+l'arrêt forcé coupe directement l'alimentation.
+
+Console : la résolution est déterminée par l'hôte distant. Les choix d'affichage modifient le rendu
+local, sans changer le mode vidéo du serveur.

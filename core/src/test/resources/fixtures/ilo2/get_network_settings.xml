@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+<GET_NETWORK_SETTINGS>
+    <ENABLE_NIC VALUE="Y"/>
+    <SHARED_NETWORK_PORT VALUE="N"/>
+    <VLAN ENABLED="N"/>
+    <VLAN_ID VALUE="0"/>
+    <SPEED_AUTOSELECT VALUE="Y"/>
+    <NIC_SPEED VALUE="10"/>
+    <FULL_DUPLEX VALUE="N"/>
+    <DHCP_ENABLE VALUE="Y"/>
+    <DHCP_GATEWAY VALUE="Y"/>
+    <DHCP_DNS_SERVER VALUE="Y"/>
+    <DHCP_WINS_SERVER VALUE="Y"/>
+    <DHCP_STATIC_ROUTE VALUE="Y"/>
+    <DHCP_DOMAIN_NAME VALUE="Y"/>
+    <REG_WINS_SERVER VALUE="Y"/>
+    <REG_DDNS_SERVER VALUE="Y"/>
+    <PING_GATEWAY VALUE="N"/>
+    <GRATUITOUS_ARP VALUE="N"/>
+    <MAC_ADDRESS VALUE="00:00:00:00:00:00"/>
+    <IP_ADDRESS VALUE="192.168.1.155"/>
+    <SUBNET_MASK VALUE="255.255.255.0"/>
+    <GATEWAY_IP_ADDRESS VALUE="192.168.1.1"/>
+    <DNS_NAME VALUE="ILOREDACTED00"/>
+    <DOMAIN_NAME VALUE=""/>
+    <PRIM_DNS_SERVER VALUE="8.8.8.8"/>
+    <SEC_DNS_SERVER VALUE="0.0.0.0"/>
+    <TER_DNS_SERVER VALUE="0.0.0.0"/>
+    <PRIM_WINS_SERVER VALUE="0.0.0.0"/>
+    <SEC_WINS_SERVER VALUE="0.0.0.0"/>
+    <STATIC_ROUTE_1 DEST="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+    <STATIC_ROUTE_2 DEST="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+    <STATIC_ROUTE_3 DEST="0.0.0.0"
+                    GATEWAY="0.0.0.0"/>
+</GET_NETWORK_SETTINGS>
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>
+<?xml version="1.0"?>
+<RIBCL VERSION="2.22">
+<RESPONSE
+    STATUS="0x0000"
+    MESSAGE='No error'
+     />
+</RIBCL>

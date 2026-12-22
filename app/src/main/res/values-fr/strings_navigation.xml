@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="core_nav_servers">Serveurs</string>
+    <string name="core_nav_power_checking">Lecture de l’alimentation…</string>
+    <string name="core_nav_remote">Accès à distance</string>
+    <string name="core_nav_monitoring">Surveillance du serveur</string>
+    <string name="core_nav_control">Alimentation et démarrage</string>
+    <string name="core_nav_management">Gestion de l’iLO</string>
+</resources>

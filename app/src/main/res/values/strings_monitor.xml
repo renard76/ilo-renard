@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="monitor_fleet_title">Server monitoring</string>
+    <string name="monitor_settings">Monitoring settings</string>
+    <string name="monitor_settings_title">Background monitoring</string>
+    <string name="monitor_enabled">Enable background alerts</string>
+    <string name="monitor_settings_explanation">Monitoring is disabled by default. Controllers are queried read-only, at most once per selected interval.</string>
+    <string name="monitor_threshold">Temperature threshold (°C)</string>
+    <string name="monitor_threshold_hint">80</string>
+    <string name="monitor_invalid_threshold">Enter a threshold greater than 0 and no more than 200 °C.</string>
+    <string name="monitor_interval">Interval (minutes)</string>
+    <string name="monitor_save">Save</string>
+    <string name="monitor_permission_denied">Alerts are disabled: allow notifications in Android settings to enable them.</string>
+    <string name="monitor_channel">Server alerts</string>
+    <string name="monitor_no_servers">No servers saved.</string>
+    <string name="monitor_generation">Generation: %1$s</string>
+    <string name="monitor_loading">Reading measurements…</string>
+    <string name="monitor_unknown">Unknown</string>
+    <string name="monitor_celsius">%1$.1f °C</string>
+    <string name="monitor_summary">Power: %1$s · Max temperature: %2$s · Alerts: %3$d · Read: %4$s</string>
+    <string name="monitor_error">Read error: %1$s</string>
+    <string name="monitor_list_access">Monitor all servers</string>
+    <string name="monitor_age_seconds">%1$d s</string>
+    <string name="monitor_power_on">On</string>
+    <string name="monitor_power_off">Off</string>
+    <string name="monitor_alert_power">Power changed from %1$s to %2$s.</string>
+    <string name="monitor_alert_critical">Critical health.</string>
+    <string name="monitor_alert_degraded">Degraded health.</string>
+    <string name="monitor_alert_health_recovered">Health recovered.</string>
+    <string name="monitor_alert_temperature">Temperature above threshold: %1$.1f °C.</string>
+    <string name="monitor_alert_temperature_recovered">Temperature back below threshold.</string>
+    <string name="monitor_alert_unreachable">Server unreachable after three reads.</string>
+    <string name="monitor_alert_reconnected">Connection restored.</string>
+    <string name="monitor_watts">Power: %1$.1f W</string>
+</resources>
