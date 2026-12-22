@@ -42,3 +42,16 @@ Bibliothèque `org.metricshub:ipmi-java:2.3.00` (MetricsHub, https://github.com/
 Elle est utilisée telle que publiée sur Maven Central, sans modification, comme dépendance Gradle du module `core`
 (`implementation`) ; son code source et son texte de licence sont disponibles à l'adresse ci-dessus. Le texte complet
 de la LGPL-3.0 : https://www.gnu.org/licenses/lgpl-3.0.html.
+
+## Composants embarqués dans les applications distribuées
+
+- **Bouncy Castle** (`bcprov`, `bctls`, `bcutil`, 1.87) — TLS 1.0/1.1 hérité des iLO 2 et iLO 3. Licence MIT
+  (« Bouncy Castle License »), Copyright (c) 2000-2026 The Legion of the Bouncy Castle Inc. — https://www.bouncycastle.org/
+- **FlatLaf** (3.6.1) — apparence de l'application de bureau. Licence Apache-2.0 (texte : `LICENSES/Apache-2.0.txt`),
+  Copyright FormDev Software GmbH — https://www.formdev.com/flatlaf/
+- **OpenJDK 17** — runtime Java embarqué dans l'installeur Windows (Eclipse Temurin 17, x64) et dans le paquet `.deb`
+  (runtime créé par `jpackage` à partir d'OpenJDK 17). Licence GNU GPL version 2 avec « Classpath Exception ».
+  Les textes de licence accompagnent le runtime (dossier `runtime/legal` ou `lib/runtime/legal`). Code source :
+  https://github.com/adoptium/jdk17u et https://openjdk.org/ . Le runtime peut être remplacé par un autre JDK 17.
+
+Les bibliothèques de test (JUnit, etc.) ne sont pas distribuées.
